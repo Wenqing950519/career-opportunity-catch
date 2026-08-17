@@ -1,6 +1,8 @@
 # Opportunity Catch Governance
 
-Inherits every rule in `skills/_shared/governance.md`. Mode-specific rules:
+Inherits every rule in the platform-wide governance contract: https://github.com/Wenqing950519/career-tools/blob/master/contracts/governance.md
+
+Mode-specific rules:
 
 1. **Freshness over volume.** An expired opportunity is worse than no opportunity. Discard past deadlines silently is not allowed either — report the count of discarded expired items so the user trusts the filter.
 2. **Discovery is not verification.** Aggregators, search results, and reposts are discovery sources. Deadlines, eligibility, prizes, and requirements are facts; facts cited in the final list must state their source level: 官方（official site/rules）or 聚合（aggregator/repost, unverified）.
